@@ -27,11 +27,11 @@ class TestEnterToProfilePage:
 
         #Ожидание перехода на страницу профиля
         WebDriverWait(driver, 10).until(
-            EC.url_to_be("https://stellarburgers.education-services.ru/account/profile")
+            EC.url_to_be(profile_page)
         )
 
         # Финальная проверка URL профиля
-        assert driver.current_url == "https://stellarburgers.education-services.ru/account/profile", \
+        assert driver.current_url == profile_page, \
             "ОШИБКА!!! Не произошёл переход на страницу профиля после повторного нажатия кнопки «Личный кабинет»"
 
 class TestEnterToDesignerPage:
@@ -58,11 +58,11 @@ class TestEnterToDesignerPage:
 
         #Ожидание перехода на страницу профиля
         WebDriverWait(driver, 10).until(
-            EC.url_to_be("https://stellarburgers.education-services.ru/")
+            EC.url_to_be(main_site)
         )
 
         # Финальная проверка URL профиля
-        assert driver.current_url == "https://stellarburgers.education-services.ru/", \
+        assert driver.current_url == main_site, \
             "ОШИБКА!!! Не произошёл переход на страницу Конструктора из «Личный кабинет»"
          
 class TestExitFromProfilePage:
@@ -93,9 +93,10 @@ class TestExitFromProfilePage:
         exit_button.click()
 
         WebDriverWait(driver, 10).until(
-            EC.url_to_be("https://stellarburgers.education-services.ru/login"),
+            EC.url_to_be(login_page),
             message="Не произошёл переход на страницу входа"
         )
 
-        assert driver.current_url == "https://stellarburgers.education-services.ru/login", \
+        assert driver.current_url == login_page, \
             "ОШИБКА!!! Не произошёл переход на страницу входа из «Личный кабинет»"
+
