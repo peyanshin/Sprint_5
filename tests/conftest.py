@@ -21,7 +21,7 @@ def driver():                                                                  #
 
     browser.quit()                                                             #   V
 
-@pytest.fixture(scope='session')                                               #   V
+@pytest.fixture(scope='function')                                              #   V
 #Генерирует и возвращает данные зарегистрированного пользователя
 def registered_user():
     name = generate_random_name()
@@ -40,4 +40,5 @@ def login(driver): #Фикстура для авторизации пользо�
     driver.find_element(*Locators.REGISTER_BUTTON).click()
 
     return driver
+
 
