@@ -1,5 +1,4 @@
 import pytest                                                                  #   V
-import time                                                                    #   V
 from curl import *                                                             #   V
 from data import *                                                             #   V
 from locators import *                                                         #   V
@@ -19,9 +18,7 @@ def driver():                                                                  #
     browser = webdriver.Chrome(options=options)                                #   V
     browser.get(main_site)                                                     #   V
     yield browser      
-    
-    time.sleep(1)
-                                                            #   V
+
     browser.quit()                                                             #   V
 
 @pytest.fixture(scope='session')                                               #   V
@@ -43,3 +40,4 @@ def login(driver): #Фикстура для авторизации пользо�
     driver.find_element(*Locators.REGISTER_BUTTON).click()
 
     return driver
+
