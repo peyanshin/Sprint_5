@@ -16,6 +16,7 @@ class Locators:
     REG_PASSWORD = (By.XPATH, "//label[text()='Пароль']/following-sibling::input") #поле ввода Пароля в окне Регистрации                                                          V
     REG_FIN_BUTTON = (By.XPATH, "//button[contains(@class, 'button_button__33qZ0') and text()='Зарегистрироваться']") #кнопка Зарегистрироваться в окне Регистрации               V
     LOG_REG_BUTTON = (By.XPATH, "//a[@href='/login' and text()='Войти']") #кнопка Войти в окне Регистрации                                                                        V
+    WRO_PASSWORD = (By.XPATH, "//p[@class='input__error text_type_main-default' and contains(text(), 'Некорректный пароль')]") #Появление подсказки Некорректный пароль           V
  
     #Локаторы окна восстановления пароля
     FOG_PAS_BUTTON = (By.XPATH, "//a[@href='/forgot-password' and text()='Восстановить пароль']") #кнопка Восстановить пароль                                                     V
