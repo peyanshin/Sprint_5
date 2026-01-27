@@ -1,7 +1,6 @@
 from locators import *
 from data import *
 from curl import *
-import time
 
 from selenium.webdriver.support.wait import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
@@ -21,7 +20,6 @@ class TestLoginWithCredentials:
 
         #Отправка формы через кнопку Войти        
         driver.find_element(*Locators.LOG_BUTTON).click() 
-        time.sleep(1)
 
         #Проверка перехода на главную страницу после нажатия на кнопку Войти
         WebDriverWait(driver, 10).until(
@@ -41,8 +39,6 @@ class TestLoginWithCredentials:
         # Финальная проверка URL профиля
         assert driver.current_url == "https://stellarburgers.education-services.ru/account/profile", \
             "ОШИБКА!!! Не произошёл переход на страницу профиля после повторного нажатия кнопки «Личный кабинет»"
-        print()
-        print("test_success_login_from_private_button - Тест пройден. Вход через кнопку Личный кабинет произошёл")
 
     def test_success_login_from_enter_button(self, driver):                                     #Вход через кнопку Войти в аккаунт
         #Переход на домашнюю страницу         
@@ -57,7 +53,6 @@ class TestLoginWithCredentials:
 
         #Отправка формы через кнопку Войти        
         driver.find_element(*Locators.LOG_BUTTON).click() 
-        time.sleep(1)
 
         #Проверка перехода на главную страницу после нажатия на кнопку Войти
         WebDriverWait(driver, 10).until(
@@ -77,8 +72,6 @@ class TestLoginWithCredentials:
         # Финальная проверка URL профиля
         assert driver.current_url == "https://stellarburgers.education-services.ru/account/profile", \
             "ОШИБКА!!! Не произошёл переход на страницу профиля после повторного нажатия кнопки «Личный кабинет»"
-        print()
-        print("test_success_login_from_enter_button - Тест пройден. Вход через кнопку Войти в аккаунт произошёл")
 
     def test_success_login_from_registration_button(self, driver):                                     #Вход через форму регистрации
         #Переход на домашнюю страницу         
@@ -95,7 +88,6 @@ class TestLoginWithCredentials:
 
         #Отправка формы через кнопку Войти        
         driver.find_element(*Locators.LOG_BUTTON).click() 
-        time.sleep(1)
 
         #Проверка перехода на главную страницу после нажатия на кнопку Войти
         WebDriverWait(driver, 10).until(
@@ -115,8 +107,6 @@ class TestLoginWithCredentials:
         # Финальная проверка URL профиля
         assert driver.current_url == "https://stellarburgers.education-services.ru/account/profile", \
             "ОШИБКА!!! Не произошёл переход на страницу профиля после повторного нажатия кнопки «Личный кабинет»"
-        print()
-        print("test_success_login_from_registration_button - Тест пройден. Вход через кнопку форму регистрации произошёл")
 
     def test_success_login_from_recovery_button(self, driver):                                     #Вход через форму Восстановить пароль
         #Переход на домашнюю страницу         
@@ -133,7 +123,6 @@ class TestLoginWithCredentials:
 
         #Отправка формы через кнопку Войти        
         driver.find_element(*Locators.LOG_BUTTON).click() 
-        time.sleep(1)
         
         #Проверка перехода на главную страницу после нажатия на кнопку Войти
         WebDriverWait(driver, 10).until(
@@ -153,6 +142,3 @@ class TestLoginWithCredentials:
         # Финальная проверка URL профиля
         assert driver.current_url == "https://stellarburgers.education-services.ru/account/profile", \
             "ОШИБКА!!! Не произошёл переход на страницу профиля после повторного нажатия кнопки «Личный кабинет»"
-        
-        print()
-        print("test_success_login_from_recovery_button - Тест пройден. Вход через кнопку форму форму Восстановить пароль произошёл")
