@@ -45,10 +45,7 @@ class TestSection:
             
             #Дополнительная проверка: убедимся, что элемент действительно виден после прокрутки
             assert sau_text_element.is_displayed(), "Элемент SAU_TEXT не отображается после прокрутки"
-            
-            print()
-            print("test_sauce_sections - Тест пройден. Вкладка «Соусы» открылась, страница пролисталась до элемента SAU_TEXT")
-            
+                      
         except TimeoutException:
             print()
             print("test_sauce_sections - Тест не пройден. Элемент SAU_TEXT не найден в течение 10 секунд")
@@ -95,10 +92,7 @@ class TestSection:
             
             #Дополнительная проверка: убедимся, что элемент действительно виден после прокрутки
             assert fil_text_element.is_displayed(), "Элемент FIL_TEXT не отображается после прокрутки"
-            
-            print()
-            print("test_filling_sections - Тест пройден. Вкладка «Начинки» открылась, страница пролисталась до элемента FIL_TEXT")
-            
+                       
         except TimeoutException:
             print()
             print("test_filling_sections - Тест не пройден. Элемент FIL_TEXT не найден в течение 10 секунд")
@@ -148,10 +142,7 @@ class TestSection:
             
             #Дополнительная проверка: убедимся, что элемент действительно виден после прокрутки
             assert bre_text_element.is_displayed(), "Элемент BRE_TEXT не отображается после прокрутки"
-            
-            print()
-            print("test_bread_sections - Тест пройден. Вкладка «Булки» открылась, страница пролисталась до элемента BRE_TEXT")
-            
+                       
         except TimeoutException:
             print()
             print("test_bread_sections - Тест не пройден. Элемент BRE_TEXT не найден в течение 10 секунд")
@@ -159,4 +150,5 @@ class TestSection:
         except Exception as e:
             print()
             print(f"test_bread_sections - Тест не пройден. Произошла ошибка: {str(e)}")
+
             raise
