@@ -25,11 +25,11 @@ class Locators:
     MAI_LOG_BUTTON = (By.XPATH, "//p[contains(@class, 'AppHeader_header__linkText') and text()='Конструктор']") #кнопка лого Stellar burger                                       V
     CON_BUTTON = (By.XPATH, "//*[text()='Конструктор']") #кнопка Конструктор                                                                                                      V
 
-    BRE_BUTTON = (By.XPATH, "//div[contains(@class, 'tab_tab') //span[text()='Булки']]") #кнопка Булки в Конструкторе                                                             V
+    BRE_BUTTON = (By.XPATH, "//div[contains(@class, 'tab_tab') and .//span[text()='Булки']]") #кнопка Булки в Конструкторе                                                        V
     BRE_TEXT=(By.XPATH, "//h2[contains(@class, 'text_type_main-medium') and text()='Булки']") #текст Булки в Конструкторе                                                         V
 
-    SAU_BUTTON = (By.XPATH, "//div[contains(@class, 'tab_tab')] //span[text()='Соусы']") #кнопка Соус в Конструкторе                                                              V
+    SAU_BUTTON = (By.XPATH, "//div[contains(@class, 'tab_tab') and .//span[text()='Соусы']]") #кнопка Соус в Конструкторе                                                         V
     SAU_TEXT = (By.XPATH, "//h2[contains(@class, 'text_type_main-medium') and text()='Соусы']") #текст Соусы в Конструкторе                                                       V
 
-    FIL_BUTTON = (By.XPATH, "//div[contains(@class, 'tab_tab')] //span[text()='Начинки']") #кнопка Начинки в Конструкторе                                                         V
+    FIL_BUTTON = (By.XPATH, "//div[contains(@class, 'tab_tab') and .//span[text()='Начинки']]") #кнопка Начинки в Конструкторе                                                    V
     FIL_TEXT = (By.XPATH, "//h2[contains(@class, 'text_type_main-medium') and text()='Начинки']") #текст Соусы в Конструкторе                                                     V
