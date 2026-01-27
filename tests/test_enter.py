@@ -1,7 +1,6 @@
 from locators import *
 from data import *
 from curl import *
-import time
 
 from selenium.common.exceptions import TimeoutException
 from selenium.webdriver.support.wait import WebDriverWait
@@ -34,9 +33,6 @@ class TestEnterToProfilePage:
         # Финальная проверка URL профиля
         assert driver.current_url == "https://stellarburgers.education-services.ru/account/profile", \
             "ОШИБКА!!! Не произошёл переход на страницу профиля после повторного нажатия кнопки «Личный кабинет»"
-        print()
-        print("test_success_enter_profile_from_main_page - Тест пройден. Переход через кнопку Личный кабинет произошёл")
-        
 
 class TestEnterToDesignerPage:
 
@@ -68,8 +64,6 @@ class TestEnterToDesignerPage:
         # Финальная проверка URL профиля
         assert driver.current_url == "https://stellarburgers.education-services.ru/", \
             "ОШИБКА!!! Не произошёл переход на страницу Конструктора из «Личный кабинет»"
-        print()
-        print("test_success_enter_designer_from_profile - Тест пройден. Вход в Конструктор из Личного кабинета произошёл")
          
 class TestExitFromProfilePage:
 
@@ -105,5 +99,3 @@ class TestExitFromProfilePage:
 
         assert driver.current_url == "https://stellarburgers.education-services.ru/login", \
             "ОШИБКА!!! Не произошёл переход на страницу входа из «Личный кабинет»"
-        print()
-        print("test_success_exit_from_profile - Тест пройден. Переход на страницу Входа при нажатии на кнопку Выход в Личном кабинете произошёл")
