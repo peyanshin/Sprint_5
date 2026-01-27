@@ -23,9 +23,9 @@ class TestLoginWithCredentials:
 
         #Проверка перехода на главную страницу после нажатия на кнопку Войти
         WebDriverWait(driver, 10).until(
-            EC.url_to_be("https://stellarburgers.education-services.ru/")
+            EC.url_to_be(main_site)
         )
-        assert driver.current_url == "https://stellarburgers.education-services.ru/", \
+        assert driver.current_url == main_site, \
             "ОШИБКА!!! Не произошёл переход на главную страницу после авторизации"
 
         #Повторное нажатие на кнопку «Личный кабинет»
@@ -33,11 +33,11 @@ class TestLoginWithCredentials:
 
         #Ожидание перехода на страницу профиля
         WebDriverWait(driver, 10).until(
-            EC.url_to_be("https://stellarburgers.education-services.ru/account/profile")
+            EC.url_to_be(profile_page)
         )
 
         # Финальная проверка URL профиля
-        assert driver.current_url == "https://stellarburgers.education-services.ru/account/profile", \
+        assert driver.current_url == profile_page, \
             "ОШИБКА!!! Не произошёл переход на страницу профиля после повторного нажатия кнопки «Личный кабинет»"
 
     def test_success_login_from_enter_button(self, driver):                                     #Вход через кнопку Войти в аккаунт
@@ -56,9 +56,9 @@ class TestLoginWithCredentials:
 
         #Проверка перехода на главную страницу после нажатия на кнопку Войти
         WebDriverWait(driver, 10).until(
-            EC.url_to_be("https://stellarburgers.education-services.ru/")
+            EC.url_to_be(main_site)
         )
-        assert driver.current_url == "https://stellarburgers.education-services.ru/", \
+        assert driver.current_url == main_site, \
             "ОШИБКА!!! Не произошёл переход на главную страницу после авторизации"
 
         #Повторное нажатие на кнопку «Личный кабинет»
@@ -66,11 +66,11 @@ class TestLoginWithCredentials:
 
         #Ожидание перехода на страницу профиля
         WebDriverWait(driver, 10).until(
-            EC.url_to_be("https://stellarburgers.education-services.ru/account/profile")
+            EC.url_to_be(profile_page)
         )
 
         # Финальная проверка URL профиля
-        assert driver.current_url == "https://stellarburgers.education-services.ru/account/profile", \
+        assert driver.current_url == profile_page, \
             "ОШИБКА!!! Не произошёл переход на страницу профиля после повторного нажатия кнопки «Личный кабинет»"
 
     def test_success_login_from_registration_button(self, driver):                                     #Вход через форму регистрации
@@ -91,9 +91,9 @@ class TestLoginWithCredentials:
 
         #Проверка перехода на главную страницу после нажатия на кнопку Войти
         WebDriverWait(driver, 10).until(
-            EC.url_to_be("https://stellarburgers.education-services.ru/")
+            EC.url_to_be(main_site)
         )
-        assert driver.current_url == "https://stellarburgers.education-services.ru/", \
+        assert driver.current_url == main_site, \
             "ОШИБКА!!! Не произошёл переход на главную страницу после авторизации"
 
         #Повторное нажатие на кнопку «Личный кабинет»
@@ -101,11 +101,11 @@ class TestLoginWithCredentials:
 
         #Ожидание перехода на страницу профиля
         WebDriverWait(driver, 10).until(
-            EC.url_to_be("https://stellarburgers.education-services.ru/account/profile")
+            EC.url_to_be(profile_page)
         )
 
         # Финальная проверка URL профиля
-        assert driver.current_url == "https://stellarburgers.education-services.ru/account/profile", \
+        assert driver.current_url == profile_page, \
             "ОШИБКА!!! Не произошёл переход на страницу профиля после повторного нажатия кнопки «Личный кабинет»"
 
     def test_success_login_from_recovery_button(self, driver):                                     #Вход через форму Восстановить пароль
@@ -126,9 +126,9 @@ class TestLoginWithCredentials:
         
         #Проверка перехода на главную страницу после нажатия на кнопку Войти
         WebDriverWait(driver, 10).until(
-            EC.url_to_be("https://stellarburgers.education-services.ru/")
+            EC.url_to_be(main_site)
         )
-        assert driver.current_url == "https://stellarburgers.education-services.ru/", \
+        assert driver.current_url == main_site, \
             "ОШИБКА!!! Не произошёл переход на главную страницу после авторизации"
 
         #Повторное нажатие на кнопку «Личный кабинет»
@@ -136,9 +136,10 @@ class TestLoginWithCredentials:
 
         #Ожидание перехода на страницу профиля
         WebDriverWait(driver, 10).until(
-            EC.url_to_be("https://stellarburgers.education-services.ru/account/profile")
+            EC.url_to_be(profile_page)
         )
 
         # Финальная проверка URL профиля
-        assert driver.current_url == "https://stellarburgers.education-services.ru/account/profile", \
+        assert driver.current_url == profile_page, \
             "ОШИБКА!!! Не произошёл переход на страницу профиля после повторного нажатия кнопки «Личный кабинет»"
+
