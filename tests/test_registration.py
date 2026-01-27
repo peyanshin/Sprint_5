@@ -1,4 +1,3 @@
-import time
 from locators import *
 from helper import *
 from curl import *
@@ -26,7 +25,6 @@ class TestRegistrationWithNewCredentials:
         driver.find_element(*Locators.REG_NAME).send_keys(name)
         driver.find_element(*Locators.REG_EMAIL).send_keys(email)
         driver.find_element(*Locators.REG_PASSWORD).send_keys(password)
-        time.sleep(1)
 
         #Отправка формы через кнопку «Зарегистрироваться»
         driver.find_element(*Locators.REG_FIN_BUTTON).click()
@@ -70,6 +68,3 @@ class TestRegistrationWithWrongCredentials:
             raise AssertionError(
                 "Элемент с сообщением 'Некорректный пароль' не появился в течение 3 секунд"
             )
-
-        print()
-        print("test_wrong_password_registration - Тест пройден. Пароль не принят. Возникло сообщение 'Некорректный пароль'")
