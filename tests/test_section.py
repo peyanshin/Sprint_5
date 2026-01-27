@@ -12,12 +12,9 @@ class TestSection:
         #Переход на домашнюю страницу 
         driver.get(main_site)
         
-        #Ожидание и клик по вкладке "Соусы" (родительский div)
+        #Ожидание и клик по вкладке "Соусы"
         sauce_tab = WebDriverWait(driver, 10).until(
-            EC.element_to_be_clickable((
-                By.XPATH,
-                "//div[contains(@class, 'tab_tab') and .//span[text()='Соусы']]"
-            ))
+            EC.element_to_be_clickable(Locators.SAU_BUTTON)
         )
         sauce_tab.click()
 
@@ -59,12 +56,9 @@ class TestSection:
         #Переход на домашнюю страницу 
         driver.get(main_site)
         
-        #Ожидание и клик по вкладке "Начинки" (родительский div)
+        #Ожидание и клик по вкладке "Начинки"
         filling_tab = WebDriverWait(driver, 10).until(
-            EC.element_to_be_clickable((
-                By.XPATH,
-                "//div[contains(@class, 'tab_tab') and .//span[text()='Начинки']]"
-            ))
+            EC.element_to_be_clickable(Locators.FIL_BUTTON)
         )
         filling_tab.click()
 
@@ -109,12 +103,9 @@ class TestSection:
         #Переход на вкладку Соусы
         driver.find_element(*Locators.SAU_BUTTON).click()
 
-        #Ожидание и клик по вкладке "Булки" (родительский div)
+        #Ожидание и клик по вкладке "Булки"
         bread_tab = WebDriverWait(driver, 10).until(
-            EC.element_to_be_clickable((
-                By.XPATH,
-                "//div[contains(@class, 'tab_tab') and .//span[text()='Булки']]"
-            ))
+            EC.element_to_be_clickable(Locators.BRE_BUTTON)
         )
         bread_tab.click()
         
@@ -152,3 +143,4 @@ class TestSection:
             print(f"test_bread_sections - Тест не пройден. Произошла ошибка: {str(e)}")
 
             raise
+
